@@ -63,7 +63,7 @@
 | Langkah pasang   | Pasang pada freespace |
 | Tautan tiket  |  |
 | Ekspektasi  | /dev/sda1 (boot dari Windows 8.1), /dev/sda2 (windows 8.1), /dev/sda3 (extended), /dev/sda5 (swap), /dev/sda6 (root) |
-| BIFT |  :x:   Belum dapat diterapkan di `bift` |
+| BIFT |  :question:   Belum dapat diterapkan di `bift` |
 
 | Nomor  jahitan |  Herpiko | Aftian | MHY |
 | -------- | -------- | --------- | -----------|
@@ -76,7 +76,7 @@
 | Langkah pasang   | Pasang pada freespace |
 | Tautan tiket  |  |
 | Ekspektasi  | /dev/sda1 (boot dari Windows 8.1), /dev/sda2 (windows 8.1), /dev/sda3 (extended), /dev/sda5 (swap), /dev/sda6 (root) |
-| BIFT |  :x:   Belum dapat diterapkan di `bift` |
+| BIFT |  :question:   Belum dapat diterapkan di `bift` |
 
 | Nomor  jahitan |  Herpiko | Aftian | MHY |
 | -------- | -------- | --------- | -----------|
@@ -89,7 +89,7 @@
 | Langkah pasang   | Pasang pada freespace |
 | Tautan tiket  |  |
 | Ekspektasi  | /dev/sda1 (boot dari Windows 8.1), /dev/sda2 (windows 8.1), /dev/sda3 (extended), /dev/sda5 (swap), /dev/sda6 (root) |
-| BIFT |  :x:   Belum dapat diterapkan di `bift` |
+| BIFT |  :question:   Belum dapat diterapkan di `bift` |
 
 | Nomor  jahitan |  Herpiko | Aftian | MHY |
 | -------- | -------- | --------- | -----------|
@@ -143,7 +143,7 @@
 | Langkah pasang   | Pasang pada partisi root BlankOn |
 | Tautan tiket  |  |
 | Ekspektasi  | GPT, /dev/sda1 (BIOS_Boot), /dev/sda2 (swap), /dev/sda3 (root) |
-| BIFT |  |
+| BIFT | :construction: Belum diterapkan di `bift` |
 
 | Nomor  jahitan |  Herpiko | Aftian |
 | -------- | -------- | --------- |
@@ -156,7 +156,7 @@
 | Langkah pasang   | Pasang pada freespace |
 | Tautan tiket  |  |
 | Ekspektasi  | /dev/sda1 (boot dari Windows 8), /dev/sda2 (windows 8), /dev/sda3 (swap), /dev/sda4 (root) |
-| BIFT |  |
+| BIFT | :construction: Belum diterapkan di `bift` |
 
 | Nomor  jahitan |  Herpiko | Aftian | MHY |
 | -------- | -------- | --------- | -----------|

@@ -1,3 +1,5 @@
+Silakan membaca [cara berkontribusi terlebih dahulu.](https://github.com/BlankOn/blankon-installer/wiki/Berkontribusi-ke-Skenario-Uji)
+
 # LEGACY BIOS
 
 ## Easy Mode

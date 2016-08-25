@@ -15,5 +15,5 @@ Format laporan skenario
 | BIFT |  _Hasil uji dari `bift`. [Lebih lanjut tentang bift.](github.com/blankon/bift)_  |
 
 | Nomor  jahitan |  _Nama penguji 1_ | _Nama penguji 2_ | _Tambahkan nama Anda di sini_ |
-| -------- | -------- | --------- |
-| 20150815 |  :x: [Tautan log galat](http://tempel.blankon.in/) | :white_check_mark: |
+| -------- | -------- | --------- | ----------- |
+| 20150815 |  :x: [Tautan log galat](http://tempel.blankon.in/) | :white_check_mark: | | 

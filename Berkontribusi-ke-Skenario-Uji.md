@@ -14,7 +14,7 @@ Jika ingin merevisi skenario yang ada, mohon dikomunikasikan di [tiket](https://
 | Langkah pasang   | _Langkah pemasangan di antar muka BlankOn Installer_  |
 | Tautan tiket  |  |
 | Ekspektasi  | _Hasil yang diharapkan dari pemasangan sistem operasi_ |
-| BIFT |  _Hasil uji dari `bift`. [Lebih lanjut tentang bift.](github.com/blankon/bift)_  |
+| BIFT |  _Hasil uji dari `bift`. [Lebih lanjut tentang bift.](https://github.com/blankon/bift)_  |
 
 | Nomor  jahitan |  _Nama penguji 1_ | _Nama penguji 2_ | _Tambahkan nama Anda di sini_ |
 | -------- | -------- | --------- | ----------- |

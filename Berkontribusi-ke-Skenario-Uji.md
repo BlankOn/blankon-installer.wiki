@@ -1,7 +1,9 @@
 Berkontribusi ke halaman Skenario Uji dapat dilakukan dengan dua cara : 
 
 - Menguji skenario dan melaporkan hasilnya
-- Merevisi dan/atau menambahkan skenario baru
+- Menambahkan skenario baru
+
+Jika ingin merevisi skenario yang ada, mohon dikomunikasikan di [tiket](https://github.com/BlankOn/blankon-installer/issues/new) terlebih dahulu.
 
 ### Format laporan skenario
 

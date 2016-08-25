@@ -52,7 +52,7 @@ Silakan membaca [cara berkontribusi terlebih dahulu.](https://github.com/BlankOn
 | Langkah pasang   | Pasang pada partisi logical |
 | Tautan tiket  |  |
 | Ekspektasi  | /dev/sda1 (primary, data aman), /dev/sda2 (primary, data aman), /dev/sda3 (extended), /dev/sda5 (swap), /dev/sda6 (root) |
-| BIFT |  :white_check_mark: heck_mark:  |
+| BIFT |  :white_check_mark: |
 
 | Nomor  jahitan |  Herpiko | Aftian |
 | -------- | -------- | --------- |

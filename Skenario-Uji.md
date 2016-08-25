@@ -163,3 +163,15 @@ Silakan membaca [cara berkontribusi terlebih dahulu.](https://github.com/BlankOn
 | Nomor  jahitan |  Herpiko | Aftian | MHY |
 | -------- | -------- | --------- | -----------|
 | |   |  |  | 
+
+## Advanced Mode
+
+:construction: 
+
+# UEFI
+
+:construction: 
+
+## Easy Mode
+
+## Advanced Mode
